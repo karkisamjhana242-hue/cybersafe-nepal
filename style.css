@@ -55,3 +55,35 @@ nav a {
 nav a:hover {
     color: #00e5ff;
 }
+.hero {
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #071426, #123b60);
+}
+
+.hero h1 {
+    font-size: 42px;
+}
+
+.hero p {
+    margin: 20px auto;
+}
+
+.btn {
+    display: inline-block;
+    background: #00d9ff;
+    color: #071426;
+    padding: 14px 25px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+section {
+    padding: 60px 20px;
+}
+
+section h2 {
+    color: #00e5ff;
+    margin-bottom: 20px;
+}
